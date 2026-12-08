@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "Smart Guide",
+  "note": "Detected project information, installed skill provenance, the .claude/skills copies (only where that folder cannot link to .agents/skills), and the agents and MCP servers Smart Guide added. Safe to commit; edit skills and agents, not this file.",
+  "analysis": {
+    "fingerprint": "a3f52c0a10f28bd12490ccaff90b7beac3fdb8538a7d314b2704022a274d3e4e",
+    "analyzedAt": "2026-12-08T13:33:54.881Z",
+    "projectTypes": [
+      "mobile"
+    ],
+    "languages": [
+      "dart"
+    ],
+    "frameworks": [
+      "flutter"
+    ],
+    "architecture": [],
+    "stateManagement": [],
+    "dependencyInjection": [],
+    "testing": [
+      "flutter-test"
+    ],
+    "buildTools": [],
+    "conventions": [
+      "dart-lints"
+    ],
+    "aiInstructions": [],
+    "existingAgentSkills": [],
+    "services": [],
+    "commands": [
+      {
+        "path": "",
+        "kind": "install",
+        "command": "flutter pub get"
+      },
+      {
+        "path": "",
+        "kind": "test",
+        "command": "flutter test"
+      },
+      {
+        "path": "",
+        "kind": "lint",
+        "command": "flutter analyze"
+      },
+      {
+        "path": "",
+        "kind": "format",
+        "command": "dart format ."
+      }
+    ],
+    "projects": [
+      {
+        "path": "",
+        "domain": "mobile",
+        "stack": "Flutter + Android + iOS",
+        "confidence": 1
+      }
+    ],
+    "tags": [
+      "dart",
+      "dart-lints",
+      "flutter",
+      "flutter-test",
+      "mobile",
+      "tests"
+    ]
+  },
+  "skills": {
+    "code-review": {
+      "source": "smart-guide-library",
+      "version": "1.0.0",
+      "installedAt": "2026-12-08T13:33:58.630Z",
+      "contentHash": "c8b2570b3b63909253a75c9c5f9e5fbd5ce514ccf94c09d36c914dab31f27271",
+      "matchedBy": [
+        "mobile"
+      ]
+    },
+    "flutter": {
+      "source": "smart-guide-library",
+      "version": "2.0.0",
+      "installedAt": "2026-12-08T13:33:58.633Z",
+      "contentHash": "62fcd0a4377db15b1fdeca6c0bf6b882f1f8e9032edb70ec3375cdb9d0f1216f",
+      "matchedBy": [
+        "flutter"
+      ]
+    },
+    "git-workflow": {
+      "source": "smart-guide-library",
+      "version": "1.0.0",
+      "installedAt": "2026-12-08T13:33:58.635Z",
+      "contentHash": "9f95d0f8fa25c766032f06901f4473b2e5be3e343d82058379d120838476866d",
+      "matchedBy": [
+        "mobile"
+      ]
+    },
+    "secure-coding": {
+      "source": "smart-guide-library",
+      "version": "1.0.0",
+      "installedAt": "2026-12-08T13:33:58.638Z",
+      "contentHash": "5b6a1bf0899191f2c5abd5ffb4922d050e3a09d86090de68cf5431f216403f24",
+      "matchedBy": [
+        "mobile"
+      ]
+    },
+    "unit-testing": {
+      "source": "smart-guide-library",
+      "version": "2.0.0",
+      "installedAt": "2026-12-08T13:33:58.642Z",
+      "contentHash": "0ab995d75ad606cf8042ff564741d31a0edbdd0760fe06aa56bee5062249c4b6",
+      "matchedBy": [
+        "tests"
+      ]
+    }
+  },
+  "declined": [],
+  "copies": {},
+  "mcp": {
+    "context7": {
+      "addedAt": "2026-12-08T13:34:17.749Z",
+      "files": [
+        ".mcp.json",
+        ".vscode/mcp.json"
+      ]
+    },
+    "dart": {
+      "addedAt": "2026-12-08T13:34:17.749Z",
+      "files": [
+        ".mcp.json",
+        ".vscode/mcp.json"
+      ]
+    }
+  },
+  "declinedMcp": [],
+  "subagents": {
+    "accessibility-auditor": {
+      "version": "2.0.0",
+      "addedAt": "2026-12-08T13:34:04.892Z"
+    },
+    "code-reviewer": {
+      "version": "2.0.1",
+      "addedAt": "2026-12-08T13:34:04.892Z"
+    },
+    "debugger": {
+      "version": "2.0.0",
+      "addedAt": "2026-12-08T13:34:04.892Z"
+    },
+    "docs-writer": {
+      "version": "2.0.0",
+      "addedAt": "2026-12-08T13:34:04.892Z"
+    },
+    "mobile-release-reviewer": {
+      "version": "2.0.0",
+      "addedAt": "2026-12-08T13:34:04.892Z"
+    },
+    "performance-engineer": {
+      "version": "2.0.0",
+      "addedAt": "2026-12-08T13:34:04.892Z"
+    },
+    "refactoring-specialist": {
+      "version": "2.0.1",
+      "addedAt": "2026-12-08T13:34:04.892Z"
+    },
+    "security-auditor": {
+      "version": "2.0.0",
+      "addedAt": "2026-12-08T13:34:04.892Z"
+    },
+    "test-engineer": {
+      "version": "2.0.1",
+      "addedAt": "2026-12-08T13:34:04.892Z"
+    }
+  },
+  "declinedSubagents": []
+}
